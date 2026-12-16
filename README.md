@@ -6,7 +6,7 @@ OpenTactic extends the geometric deep learning principles of [TacticAI](https://
 
 ---
 
-## 🏗️ System Architecture
+## System Architecture
 
 1. **Detection & Multi-Object Tracking (`YOLOv8` + `ByteTrack`):**
    - Detects players and the ball per frame, extracting ground-contact foot anchors $(x_{\text{center}}, y_{\text{bottom}})$ and maintaining occlusion-resilient player IDs.
@@ -21,20 +21,20 @@ OpenTactic extends the geometric deep learning principles of [TacticAI](https://
 
 ---
 
-## 📊 Dataset
+## Dataset
 
 - **DFL Bundesliga Data Shootout:** 460 broadcast match video clips (30 seconds each) paired with timestamped event annotations (`play`, `challenge`, `throwin`).
 
 ---
 
-## 🎯 Target Evaluation Metrics
+##  Target Evaluation Metrics
 
 - **Calibration & Tracking:** Jaccard Index for Camera Calibration ($\text{JaC}_\tau$), Reprojection Error ($< 0.5\text{m}$ target), and Higher Order Tracking Accuracy ($\text{HOTA}$).
 - **Tactical & Generative Quality:** Expected Threat ($\text{xT}$) / shot probability reduction, Top-$k$ pass/receiver accuracy, and physical velocity realism loss.
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 - **Computer Vision & Tracking:** Python, PyTorch, Ultralytics YOLOv8, ByteTrack, OpenCV
 - **Geometric Deep Learning:** PyTorch Geometric (`GATv2Conv`), Conditional Variational Autoencoder (CVAE)
@@ -42,7 +42,7 @@ OpenTactic extends the geometric deep learning principles of [TacticAI](https://
 
 ---
 
-## 📚 References
+##  References
 
 - Wang et al. (2024). *TacticAI: An AI Assistant for Football Tactics*. Nature Communications.
 - Magera et al. (2024). *A Universal Protocol to Benchmark Camera Calibration for Sports*. CVPR Workshops.
@@ -51,7 +51,7 @@ OpenTactic extends the geometric deep learning principles of [TacticAI](https://
 
 ---
 
-## 👤 Author
+##  Author
 
 **Muhammed Shabeeb K**  
 M.Sc. Computer Science (Machine Learning)
