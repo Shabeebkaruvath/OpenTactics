@@ -10,8 +10,8 @@ Football tracker PRO v3 (Single Annotated Video + Two-Stage Segmentation + Team 
 - Team Graph: each team's players form a graph (nodes = players, edges = neighbor gaps,
     edge weights = approximate distance in meters).
 - Ground border is used internally for filtering only (never drawn on video).
-
 Setup:  pip install transformers huggingface_hub ultralytics boxmot scikit-learn opencv-python torch
+
 Run:    python track_pro.py --video "sample.mp4" --out "output_annotated.mp4" --show
 """
 import argparse
